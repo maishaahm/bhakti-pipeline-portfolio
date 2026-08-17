@@ -1,16 +1,15 @@
 # Data Pipeline for Bhakti Wellness
 
-An automated ETL pipeline that ingests manual data exports from a practice
+Automated ETL pipeline that ingests manual data exports from a practice
 management system (Jane.app) with no API access, cleans and classifies 
-data across multiple business units, and loads it into a
-Postgres warehouse for dashboarding — built for a client with no
-in-house data or engineering team to maintain it after handoff.
+data across multiple business units, and loads it into a Postgres warehouse 
+for dashboarding.
 
 ## Business Impact
 
 - Replaces a fully manual reporting process for a multi-location health and
   wellness practice
-- Processes ~700 transactions/month across **4 distinct business units**
+- Processes ~700 transactions/month across **4 business units**
   operating under one practice management system
 - Backfills and reconciles **8 years of historical data** with a schema
   that has drifted over time (tax categories, service offerings)
